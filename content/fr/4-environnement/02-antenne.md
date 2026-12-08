@@ -20,7 +20,7 @@ Une Antenne est caractérisée principalement par un ensemble de Moyens, mis à 
 - un Service
 - un Contact
 
->[!tip]
+>[!tip] Conseil
 Il est primordial pour les agents d'aider à [[#Développer l'antenne|développer]] leur Antenne afin d'enrichir les Moyens disponibles (et de gagner de la [[01-vis#Gagner des jetons|Confiance]]).
 ## Ressources
 
@@ -75,14 +75,14 @@ A chaque fois que l'antenne est diminuée, un jeton de [[01-vis#Confiance|Confia
 - l'utilisation de la caisse noire
 - récupération de matériel, d'arme, de véhicule
 
->[!example]
+>[!example] Exemple
 >Le Directeur de l'antenne autorise l’équipe à puiser dans la caisse noire. L’Araignée retire 2 250 $ pour acheter trois Glock au marché noir. L’argent passe de la fiche d’antenne à la fiche de l’Araignée, et un jeton de confiance est retiré du pot.
 >
 >La Flèche prend un fusil de précision de l'armurerie du QG pour le garder sur lui. Le fusil quitte la fiche d’antenne pour la sienne : même cas, même coût.
 
 **Emprunt** : un véhicule ou du matériel peut être emprunté temporairement. Un jeton de confiance est dépensé à l'emprunt et est rendu à la restitution si la ressource reste utilisable (même si son état est dégradé). Afin de faciliter l'emprunt, la ressource empruntée reste inscrite sur la fiche d'antenne, mais le nom de l'agent est marqué dans la colonne "Lieu". L'agent ajoute la ressource sur sa fiche, en précisant "(emprunt)". 
 
->[!example]
+>[!example] Exemple
 >La Flèche emprunte une radio cryptée pour une planque. Il la prend dans l’armurerie et dépense un jeton de confiance. Sur la fiche d’antenne, la radio reste listée, avec « La Flèche » dans la colonne Lieu. Sur sa fiche d’agent, il écrit « radio cryptée (emprunt) ».
 >
 >- Cas 1 : il la rend intacte. Le jeton revient dans le pot.  

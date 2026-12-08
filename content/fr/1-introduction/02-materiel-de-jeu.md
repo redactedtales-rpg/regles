@@ -8,9 +8,9 @@ Pour jouer à ~~Redacted Tales~~, vous aurez besoin au minimum :
 - d'une [[fiche-agent|fiche d'Agent]] par joueur, avec crayon et gomme
 - d'une [[fiche-antenne|fiche d'Antenne]] commune à l'équipe
 - d'un jeu de 54 cartes (52 + 2 jokers)
-- de 4 types de jetons différents, par exemple jetons de poker. Prévoir une dizaine de jetons par type par joueur.
+- de 4 types de jetons différents, par exemple jetons de poker. Prévoir une dizaine de jetons par type par joueur. Les couleurs suggérées sont blanc/noir/rouge/vert.
 
->[!tip]
+>[!tip] Conseil
 > Garder sous la main le [[resume|résumé des règles]] peut aider les nouveaux joueurs à se familiariser avec le système de jeu.
 
 Evidemment, ce matériel peut être complété par le Narrateur afin de renforcer l'immersion, comme par exemple : 

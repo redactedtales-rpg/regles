@@ -8,7 +8,7 @@ CIA, KGB, DGSE, Mossad, MI5 ou autre : L'Agence est la structure qui emploie l'a
 
 L'Agence est établi dans son pays d'origine, et pilote ses agents via le relais d'une [[02-antenne|antenne locale]]. En pratique, l'Agence principale et ses intérêts sont assez éloignés du quotidien des agents. Elle donne éventuellement l'objectif des agents en début d'aventure. Occasionnellement, elle peut servir de ressort scénaristique au Narrateur. 
 
->[!example]
+>[!example] Exemple
 >Une Agence peut décider d'envoyer un espion surveiller ses propres agents, de remplacer le Directeur de l'Antenne, ou transmettre des directives rentrant en conflit avec les objectifs de la mission...
 # Relations entre agences
 

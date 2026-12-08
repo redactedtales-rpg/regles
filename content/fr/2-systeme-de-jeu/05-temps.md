@@ -26,5 +26,5 @@ Contrairement à la plupart des jeux de rôles où les joueurs restent groupés,
 
 Au début de chaque moment, le Narrateur fait un tour de table pour demander aux agents les actions qu'ils souhaitent faire, individuellement ou collectivement. C'est aussi l'occasion de s'acquitter certaines tâches (comme donner des jetons ou payer ses frais, en particulier à l'aube ou la nuit). Le Narrateur détermine si les actions sont réalisables durant ce moment, et les résout une à une. Le Narrateur peut également décider de faire des pauses et alterner entre les différentes trames narratives pour plus de dynamisme, sautant d'un agent ou groupe d'agents à l'autre. 
 
->[!tip]
+>[!tip] Conseil
 >D'expérience, une journée dure entre 1 et 3h de temps réel pour un groupe de 4 agents. Une session peut être terminée en théorie n'importe quand, mais le moment naturel est entre deux journées. 

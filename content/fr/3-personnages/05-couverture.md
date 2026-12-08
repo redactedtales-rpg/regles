@@ -10,7 +10,7 @@ La couverture est le métier officiel de l' #agent , celui qu'il exerce réellem
 - elle donne parfois **accès à des lieux, des personnes et des documents** qu'un simple touriste n'atteindrait pas ;
 - y consacrer une [[01-vis#Gagner des jetons|demi-journée rapporte un jeton de Secret]].
 
->[!example]
+>[!example] Exemple
 Mentaliste, clandestin novice, est employée du ministère de l'Énergie. En se présentant comme fonctionnaire à un voisin, elle invoque sa couverture et gagne un avantage. Une demi-journée de travail au ministère lui rapporte un jeton de Secret. Et c'est grâce à ce poste qu'elle peut interroger son responsable sur un physicien étranger.
 
 # Espion et indic

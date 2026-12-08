@@ -5,7 +5,7 @@ tags:
 ---
 Le **rôle** d'un personnage est sa spécialité dans le monde de l'espionnage, le métier qu'il remplit à son agence ou dont il vend les services. Les rôles sont également rattachés aux trois vertus de l'espionnage, qui sont la Violence, l'Influence et le Secret. 
 
->[!caution]
+>[!attention]
 Le **rôle** est à ne pas confondre avec la **[[05-couverture|couverture]]**.
 # Agent
 
@@ -18,7 +18,7 @@ Le rôle d'un agent a plusieurs fonctions dans le jeu :
 >[!important]
 Un rôle n'est pas un carcan qui empêche l'agent de faire certaines actions, mais qui seulement peut lui donner un avantage dans certaines situations. 
 
->[!tip]
+>[!tip] Conseil
 L'avantage donné par le rôle est plus ou moins facile à invoquer suivant les situations, ainsi certains rôles sont un peu plus faciles que d'autres. Le niveau de difficulté et indiqué dans la liste des rôles ci-dessous.
 ## Liste des rôles
 

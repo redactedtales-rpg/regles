@@ -18,5 +18,5 @@ Les axes principaux de la philosophie du système de règles sont :
 3. **La liberté d'approche**.  L'immense majorité des situations doit pouvoir se résoudre de plusieurs manières. Les joueurs sont invités à être à la fois imaginatifs sur leur approche et cohérents avec leurs personnages.
 4. **Le bon sens**. Une grande latitude est accordée au Narrateur pour suivre ou non les règles à la lettre et trancher les situations incertaines. L'objectif est de faire vivre aux agents une aventure qui les éprouvera sans les frustrer, et la narration prime généralement sur le reste. Il faut rester fidèle à l'esprit du jeu plus qu'à la lettre. 
 
->[!example]
+>[!example] Exemple
 Red Velvet doit infiltrer une morgue d'hôpital pour examiner un cadavre, mais l'entrée est gardée par un officier de la police secrète. Décidera-t-elle de neutraliser l'officier avec son pistolet à silencieux (risque de Violence) ? Essayera-t-elle de le soudoyer (risque d'Influence) ? Ou préférera-t-elle trouver une blouse et se faire passer pour un légiste (risque de Secret) ?

@@ -16,13 +16,13 @@ Utiliser une tentation nécessite de fournir une **contrepartie** au personnage.
 >[!important]
 >Une tentation ne peut cependant pas être de l'argent, même si elle peut être un bien matériel. 
 
->[!example]
+>[!example] Exemple
 >Une promotion, des bijoux, un être aimé, un nouvelle vie pour soi ou ses proches... ou quelque chose de plus sombre, comme de la drogue ou une vengeance.
 ## Faille
 
 Ue faille s'appuie sur une peur. Connaitre cette information compromettante, c'est tenir l'avenir du personnage entre ses mains, ce qui rend le chantage extrêmement efficace. 
 
->[!example]
+>[!example] Exemple
 La peur qu'un secret inavouable s'ébruite, qu'un proche soit blessé, qu'une dette soit réclamée, qu'un trésor de famille disparaisse...
 
 >[!note]
@@ -31,7 +31,7 @@ La peur qu'un secret inavouable s'ébruite, qu'un proche soit blessé, qu'une de
 
 Par définition, une faille est **cachée**. Elle possède alors nécessairement un **memento**. Il s'agit d'un objet matériel que le personnage conserve sur lui ou à proximité, par exemple son bureau ou son domicile, qui est intimement lié au levier. Parfois le mémento est le levier lui-même. Mettre la main sur le memento, c'est découvrir la faille. 
 
->[!example]
+>[!example] Exemple
 >Un document compromettant, une photo ou une alliance gravée, un objet de grande valeur sentimentale. 
 
 Même si le mémento peut être en apparence anodine, on considère qu'il met la puce à l'oreille de celui qui le découvre.
@@ -42,7 +42,7 @@ Ils sont **cachés, y compris pour les autres joueurs** : on n'est jamais sûr q
 
 La faille et le mémento doivent être validés par le Narrateur à la création du personnage. 
 
->[!example]
+>[!example] Exemple
 La Teigne a pour faille sa sœur cadette, restée en France. Son memento est une photo d'elle, glissée dans son portefeuille. Le Narrateur valide : la faille est crédible et la photo, facile à retrouver pour qui fouille l'agent.
 
 ## Mémento découvert
@@ -64,7 +64,7 @@ Exploiter une tentation permet de **réussir automatiquement un et un seul risqu
 >[!attention]
 Si l'agent n'honore pas son engagement, le PNJ se retournera certainement contre l'agent. 
 
->[!example]
+>[!example] Exemple
 >Un médic désire un poste à l'étranger. Red Velvet lui en promet un à la fin de l'aventure, et le médic exige une promesse d'embauche dans les trois jours. Elle peut alors recruter automatiquement l'indic sans faire de risque d'influence. Elle aura ensuite trois jours pour honorer son engagement.
 ### Exploiter une faille
 
@@ -72,7 +72,7 @@ Exploiter une faille, c'est à dire faire chanter un PNJ, donne 4 avantages lors
 - Si le risque est réussi, exploiter à nouveau la faille donnera un avantage en moins.
 - Si le risque est raté, le PNJ ne cède pas au chantage et se retournera contre l'agent. La faille devient inutilisable. 
 
->[!example]
+>[!example] Exemple
 >L'Araignée trouve la photo d'une fille cachée d'un espion ennemi à son bureau. Il s'en sert pour le menacer et le forcer à lui donner l'accès au QG de son agence. Il gagne 4 avantages : 
 >- Si le risque réussit, il pourra à nouveau faire chanter l'espion pour 3 avantages
 >- Si le risque rate, l'espion attaquera l'Araignée sur le champ

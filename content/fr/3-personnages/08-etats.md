@@ -49,7 +49,7 @@ Certaines substances peuvent cumuler certains effets, positifs et négatifs. Une
 - la découverte du mémento par un autre agent.
 - au cours d'une enquête de contre-espionnage.
 
->[!warning]
+>[!attention]
 Quand des informations sensibles sur un agent sont disséminées dans la nature, il n'y a pas de retour possible. Il n'est pas possible de perdre des crans de compromis durant l'aventure. 
 
 **Inanimé** : L'agent est inconscient jusqu'au moment suivant, ou jusqu'au lendemain, à la discrétion du Narrateur. Il ne peut être réveillé plus tôt que par des soins. Cet état ne se cumule pas.
@@ -57,7 +57,7 @@ Quand des informations sensibles sur un agent sont disséminées dans la nature,
 
 Il existe trois niveaux d'intensité pour chaque état. Les niveaux 2 et 3 sont caractérisés par les adverbes **très** et **extrêmement**. Par exemple : fatigué/très fatigué/extrêmement fatigué. 
 
->[!failure]
+>[!failure] Critique
 Si l'agent est dans un état négatif extrême, au prochain état négatif de même type, il meurt ou a minima devient hors jeu pour le reste de l'aventure (à l'appréciation du Narrateur).
 >
 > Il s'agit de la seul mécanique de jeu (hors scénario) qui peut tuer un agent.

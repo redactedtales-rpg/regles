@@ -40,10 +40,10 @@ Chaque agent possède de manière immuable 3 **traits** positifs et 3 traits né
 | Ambitieux     | Pantouflard | Autre     | Objectif personnel                                |
 | Technicien    | Archaïque   | Autre     | Utilisation de matériel adapté                    |
 | Débrouillard  | Rigide      | Autre     | Utilisation de matériel improvisé                 |
->[!tip]
+>[!tip] Astuce
 Le type de trait est noté à titre indicatif, et correspond au type de risque dans lequel ce trait peut le plus souvent être employé.
 
->[!example]
+>[!example] Exemple
 Black Eye, agent de terrain, a pour traits positifs Bagarreur (corps à corps), Athlétique (prouesses physiques hors combat) et Précis (tir et jet), et pour traits négatifs Distrait (perception), Crédule (déceler la tromperie) et Impatient (actions longues ou planifiées). Elle est redoutable dans une bagarre et se fait facilement berner dans une filature de longue haleine.
 
 # Faiblesse
@@ -59,7 +59,7 @@ Types de faiblesse :
 
 Une addiction donne un désavantage par tranche de 24h sans la satisfaire (état *descente*). Applicable sur tous les risques. Exemples d'addictions : alcool, drogue particulière, jeux d'argents, prostituées, cleptomanie...
 
->[!example]
+>[!example] Exemple
 >La Teigne est alcoolique. Tous les soir, elle boit (devenant *fébrile* et *galvanisée*). Mais un jour, une course poursuite contrarie ses plans. Elle tombe alors en *descente* et écope d'un désavantage jusqu'à sa prochaine bouteille.
 ## Vieille blessure
 
@@ -69,7 +69,7 @@ Une vieille blessure est à la fois un handicap et un signe distinctif. Le handi
 - Yeux : distrait
 - Oreilles : lourdaud
 
->[!example]
+>[!example] Exemple
 Red Velvet, initiée, a une faiblesse : une vieille blessure à l'oreille. Elle équivaut au trait négatif Lourdaud (silence, discrétion) et, comme signe distinctif, à Bizarre (se fondre dans la foule), deux désavantages dans les risques de Secret.
 ## Défauts
 
@@ -83,7 +83,7 @@ Red Velvet, initiée, a une faiblesse : une vieille blessure à l'oreille. Elle 
 - Malchanceux : les 2 sont considérés comme des échecs critiques
 - Hypersomniaque : ne gagne son jeton chaque matin que s'il réussit un pile ou face.
 
->[!example]
+>[!example] Exemple
 **Velvet Reverb** a pour défaut _Traumatisé_ (déclencheur : une cellule d'interrogatoire). Poursuivi dans un couloir d'un poste de police, il en franchit la porte. Pile ou face : carte **noire**, il est paralysé et ne peut prendre aucun risque ce moment-là.
 
 # Réalisations 

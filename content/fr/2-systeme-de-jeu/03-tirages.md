@@ -9,7 +9,7 @@ Le paquet de cartes peut être utilisé, en plus des [[02-risques|risques]], pou
 
 Un *pile ou face* (*coin flip*) est un tirage permettant d'avoir une probabilité de 50% d'obtenir un résultat. Il peut être utilisé par le Narrateur pour résoudre des situations à sa discrétion. Par convention, une carte rouge donne un résultat bénéfique pour l'agent, à l'inverse d'une carte noire. 
 
->[!example]
+>[!example] Exemple
 >**Black Eye** (4 jetons de Violence) tombe nez à nez avec un espion ennemi (4 de Violence). Un combat démarre aussitôt. Il y a égalité d'initiative. Pile ou face : carte **rouge**, Black Eye agit la première.
 # Tirage de fortune
 
@@ -27,7 +27,7 @@ En particulier les tirages de fortune sont utilisés pour :
 - des [[05-services#Service risqué|services risqués]]
 - l'ouverture de [[04-materiel#Caisse de matériel|Caisses de Matériel]]
 
->[!example]
+>[!example] Exemple
 >**L'Araignée** ouvre une caisse de matériel et annonce qu'il cherche une **radio cryptée**. Il tire :
 >
 >- **Cœur** : la caisse contient une radio cryptée _de qualité_. L'Araignée la récupère, la caisse disparaît.

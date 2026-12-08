@@ -101,7 +101,7 @@ Dans les tableaux ci-dessous, la colonne _Risqué_ indique les services qui peuv
 
 Il est possible de soigner un état grave ("très") ou extrême ("extrêmement") en utilisant un soin de coût moindre, qui fait simplement diminuer la gravité de l'état. 
 
->[!example]
+>[!example] Exemple
 Red Velvet convainc un urgentiste de soigner l'équipe en échange d'un poste à l'étranger. Il est recruté : la case *Soins* de la fiche d'antenne est remplie. Plus tard, il prescrit à Mentaliste, blessée, un arrêt de travail qui justifie son absence au ministère.
 
 ## Auxiliaire de Terrain
@@ -132,7 +132,7 @@ Les tarifs de filature et de garde du corps sont par demi-journée et par jour.
 |Grosse réparation|Coût de l'objet −1|Long|non|
 |Modification discrète (double fond, plaques, cache)|4|Long|non|
 
->[!example]
+>[!example] Exemple
 Sanglier achète une vieille 4L (coût 6). Un mécano lui compte un coût 4 pour une petite réparation (coût 6 − 2). Le mécano a un niveau d'expérience civil, plafond 5 : il peut aussi faire la grosse réparation (6 − 1 = 5), mais pas une modification qui dépasserait ce plafond.
 
 # Influence
@@ -185,7 +185,7 @@ Un coût final de 0 signifie que l'information est donnée en passant, sans frai
 
 - **Surveillance ciblée** : l'informateur observe un lieu ou une personne pendant une demi-journée et rend compte (coût 3 par demi-journée, Standard).
 
->[!example]
+>[!example] Exemple
 Spectre veut connaître le levier d'un maître espion (coût 5), une information secrète (+2) : coût 7. Il lui faut un informateur vétéran au minimum. Pour savoir où le maître espion déjeune (public), le coût tombe à 5.
 
 **Informations par un espion** : Il est possible d'obtenir d'un espion des informations grâce à un risque d'Influence réussi.

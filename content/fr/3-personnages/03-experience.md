@@ -37,7 +37,7 @@ Le **plafond** de jetons dépend de l'expérience, mais leur **répartition** en
 
 Un agent commence généralement **novice**, sauf instruction contraire du Narrateur. Il gagne **un niveau d'expérience entre chaque aventure**. 
 
->[!example]
+>[!example] Exemple
 Pour sa première aventure, **Red Velvet** est novice : 10 jetons maximum, qu'elle répartit en 4 de Secret, 4 d'Influence et 2 de Violence. A la suivante, elle a gagné un niveau : initiée, elle monte à 12 jetons et gagne une faiblesse (une vieille blessure à l'oreille).
 
 >[!note]

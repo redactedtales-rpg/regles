@@ -19,3 +19,80 @@ del {
   text-decoration-thickness: 0.12em;
   text-decoration-color: currentColor;
 }
+
+// Titres en rouge, façon dossier classifié
+h1, h2, h3, h4, h5, h6 {
+  color: var(--secondary);
+}
+h1 {
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  border-bottom: 3px solid var(--secondary);
+  padding-bottom: 0.3rem;
+}
+h2 {
+  border-bottom: 1px solid var(--secondary);
+  padding-bottom: 0.2rem;
+}
+article > h1 a[role="anchor"],
+article > h2 a[role="anchor"],
+article > h3 a[role="anchor"] { color: var(--secondary); }
+
+body { font-size: 16px; }
+
+// Liens : rouge souligné, sans le fond coloré
+a.internal {
+  background: transparent;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  &:hover { background: var(--highlight); }
+}
+
+// Tableaux : en-têtes rouges
+th, thead { color: var(--secondary); border-bottom-color: var(--secondary); }
+
+// Citation / blockquote
+blockquote, .transclude { border-left-color: var(--secondary); }
+
+// Callouts : tous aux couleurs du jeu (retire ce bloc pour retrouver les couleurs par type)
+.callout[data-callout] {
+  --color: var(--secondary);
+  --border: color-mix(in srgb, var(--secondary) 35%, transparent);
+  --bg: color-mix(in srgb, var(--secondary) 6%, transparent);
+  border-radius: 0;
+}
+.callout-title { font-family: var(--headerFont); }
+
+// Angles droits, esprit papier
+img, pre, code, .popover > .popover-inner { border-radius: 0; }
+
+::selection { background: var(--secondary); color: var(--light); }
+
+// Tampon façon dossier classifié
+.stamp {
+  display: inline-block;
+  font-family: var(--headerFont);
+  font-size: 1.6rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--secondary);
+  border: 3px solid var(--secondary);
+  border-radius: 4px;
+  padding: 0.2rem 1rem;
+  transform: rotate(-6deg);
+  opacity: 0.85;
+  place-items: center;
+  // légère usure de l'encre
+  mask-image: radial-gradient(circle at 20% 30%, #000 60%, rgba(0, 0, 0, 0.75) 100%);
+  user-select: none;
+  margin: 0.5rem 0 1.5rem;
+
+  // double cadre, comme un vrai tampon encreur
+  box-shadow: inset 0 0 0 2px var(--light), inset 0 0 0 3px var(--secondary);
+}
+
+// Variante plus petite, pour les pages internes
+.stamp.small {
+  font-size: 1rem;
+  border-width: 2px;
+}	

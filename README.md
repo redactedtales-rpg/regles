@@ -42,14 +42,6 @@ Ce dépôt **ne contient aucune campagne** : celle utilisée pour le beta-test s
 
 Les corrections, traductions et propositions sont les bienvenues, via les *issues* et *pull requests*. Merci de lire d'abord la page [Contribuer](content/fr/contribuer.md), qui précise les conditions (originalité, mention de l'usage éventuel d'une IA, licence).
 
-## Licence
-
-Sauf mention contraire, le contenu est © 2026 Bastien Courcol, publié sous licence **[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr)** (voir [LICENSE.md](LICENSE.md)).
-
-Ne sont pas couverts par cette licence : les campagnes et le matériel de jeu distribués séparément, le nom et l'identité visuelle du jeu, ainsi que les contenus de tiers signalés comme tels. Détails dans [licence.md](content/fr/licence.md).
-
-Le moteur du site, [Quartz](https://github.com/jackyzha0/quartz), reste soumis à sa propre licence (MIT).
-
 ## Crédits
 
 Auteur : Bastien Courcol. Le jeu est librement inspiré de [Cold Shadows](https://gallantknightgames.com/collections/cold-shadows) (Gallant Knight Games). Remerciements aux beta-testeurs dans la page [Crédits](content/fr/credits.md).
@@ -67,3 +59,4 @@ Tout ce qui se trouve ici reste gratuit. Si le jeu vous plaît, vous souhaitez s
 - [ ] Version EN avec sélecteur, filtrage d'explorateur
 - [ ] Explorateur à partir du sous-dossier fr
 - [ ] Breadcrumbs à partir du sous-dossier fr
+- [ ] Logos et ressources graphiques

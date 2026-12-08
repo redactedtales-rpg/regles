@@ -9,16 +9,16 @@ Ce site propose les règles de ~~Redacted Tales~~ en [[licence|accès libre]]. L
 >~~Redacted Tales~~ est toujours en phase de beta-test, les règles seront peut être amenées à évoluer, en particulier des détails d'équilibrage. La version actuelle des règles est précisée en bas de page.
 # Les règles
 
-Les règles peuvent être parcourues chapitre par chapitre et section par section comme dans un livre classique. Rendez-vous dans la [[01-presentation|présentation]] du jeu pour démarrer la lecture, et servez-vous ensuite des boutons précédent/suivant en bas de page pour suivre l'ordre logique. 
+Les règles peuvent être parcourues chapitre par chapitre et section par section comme dans un livre classique. Rendez-vous dans la [[content/fr/1-introduction/01-presentation|présentation]] du jeu pour démarrer la lecture, et servez-vous ensuite des boutons précédent/suivant en bas de page pour suivre l'ordre logique. 
 
->[!tip]
-Un système de tag a été mis en place : 
+>[!tip] Conseil
+Servez-vous des tags pour vous aiguiller : 
 >- Les pages avec le tag #agent se concentrent sur les règles utiles pour les joueurs (Agents). Elle vous donneront les clés pour prendre des décisions.
 >- Si vous comptez assurer le rôle de maître du jeu (Narrateur), vous trouverez beaucoup d'informations utiles dans les pages avec le tag #narrator. Elles vont permettront de comprendre comment le jeu réagit aux prises de décisions des agents.
 
 Alternativement, il est possible pour les joueurs de lire uniquement pages possédant le tag #quick-start pour se concentrer sur les informations principales et débuter une partie au plus vite. L'ordre de démarrage rapide conseillé est : 
 - Le [[resume|résumé des règles]]
-- La description du [[02-materiel-de-jeu|matériel de jeu]]
+- La description du [[content/fr/1-introduction/02-materiel-de-jeu|matériel de jeu]]
 - L'explication des différents [[01-categories|types de personnages]]
 - Le guide de [[creation-agent|création d'un agent]].
 # Les campagnes
@@ -28,7 +28,7 @@ Ce site ne contient aucune campagne. Les joueurs sont encouragés à créer leur
 La campagne servant au beta-test de ~~Redacted Tales~~ est encore en cours de développement. Elle sera mise en ligne quand son état sera satisfaisant, dans des modalités à définir. 
 # Soutien et contributions
 
-Les [[contribuer|contributions]] au projet sont les bienvenues, et se font via github. 
+Les [[contribuer|contributions]] au projet sont les bienvenues, et se font via GitHub. 
 
 Si vous voulez me faire un retour sur ~~Redacted Tales~~, partager vos impressions ou raconter vos aventures, n'hésitez à [[licence#Contact|m'envoyer un mail]] ou me laisser un commentaire sur ma [page ko-fi](https://ko-fi.com/bastiencourcol). J'ai créé ce jeu pour mon plaisir personnel, mais si d'autres personnes l'apprécient et le font savoir, cela me donnera d'autant plus de motivation pour l'étoffer et le faire vivre. 
 

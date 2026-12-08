@@ -78,7 +78,7 @@ Des modificateurs s'appliquent alors en fonction de l'écart entre le prix propo
 | +1 coût                                      | 3 avantages    |
 Le Narrateur peut toujours refuser le risque d'influence s'il considère que la partie adverse n'a aucune chance d'accepter une offre. 
 
->[!example]
+>[!example] Exemple
 >Spectre souhaite acheter un pistolet (coût 5) de qualité (+1) au marché noir (+1) à un contrebandier qu'il n'a pas recruté. Le coût final (7), correspond à 800\$, qu'il n'a pas. Il essaye de négocier 400\$, soit un coût de 6. Il doit donc réussir un risque d'influence avec 3 désavantages.  
 >
 >Spectre possède 5 jetons d'influence, contre les 4 de secret de son indic (1 avantage). Il invoque également son trait *roublard* (1 avantage), et paye un jeton supplémentaire (2 avantages). 

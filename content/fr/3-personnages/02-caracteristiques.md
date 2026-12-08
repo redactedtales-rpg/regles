@@ -7,7 +7,7 @@ Cette section liste les différentes caractéristiques des personnages, que l'on
 
 Tout les caractéristiques d'un #agent sont consignées sur sa [[fiche-agent|fiche]], que le joueur emporte d'une session à l'autre.
 
->[!tip]
+>[!tip] Conseil
 Pour construire un agent pas à pas, de l'idée de départ à la fiche remplie, voir l'annexe [[creation-agent|Créer un Agent]]. 
 
 | Élément                          | Description                                     | Effet principal                                         | Détail                                                                  |
@@ -35,7 +35,7 @@ L'identité regroupe tout ce qui ne se traduit pas directement en règles mais d
 
 Cette partie reste libre. Elle sert surtout au joueur et au Narrateur : une bonne backstory suggère des traits, une faille, une couverture, et donne au Narrateur de quoi tisser des intrigues autour de l'agent.
 
->[!example]
+>[!example] Exemple
 Red Velvet est une agente de terrain de 51 ans, professeur de chant de métier. Sa carrure et sa voix portent, ce qui la sert quand elle doit convaincre ou intimider, et la dessert quand il faut passer inaperçu : sa description en tient compte.
 
 ## Nom de code
@@ -46,7 +46,7 @@ Mécaniquement, il fonctionne comme un **quatrième trait positif**, de portée 
 
 Un agent peut changer de nom de code **entre deux aventures**, jamais au cours d'une même aventure.
 
->[!example]
+>[!example] Exemple
 >Sanglier de la Tunguska (« Fonceur ») s'engouffre dans une ruelle à toute allure pour semer un poursuivant : son nom de code évoque exactement ce genre d'action, il fait valoir un avantage. Le même nom ne l'aide en rien pour tenir un discours à l'ambassadeur.
 >
 >D'autres exemples : **Black Eye** (« la castagne »), **Spectre** (actions furtives, incognito), **Velvet Reverb** (matériel de son).
@@ -55,7 +55,7 @@ Un agent peut changer de nom de code **entre deux aventures**, jamais au cours d
 
 En plus de la mission collective, chaque agent peut recevoir du Narrateur un **objectif personnel**, réalisable au cours de l'aventure.
 
->[!tip]
+>[!tip] Conseil
 Il doit être **simple, rapide et permettre plusieurs approches**. 
 Exemples : identifier, assassiner, récupérer, localiser ou piéger une cible ; amasser des ressources ; rencontrer son officier traitant (pour un agent double).
 
@@ -65,7 +65,7 @@ Un objectif se décompose en **sous-objectifs**, cochés au fur et à mesure de 
 - **remplis pour moitié ou plus** à la fin de l'aventure : l'agent gagne aussi sa réalisation, on considère qu'il termine le travail entre deux aventures ;
 - **remplis pour moins de la moitié** : pas de réalisation. L'agent choisit de poursuivre le même objectif dans l'aventure suivante ou d'en changer et de repartir de zéro.
 
->[!example]
+>[!example] Exemple
 Black Eye reçoit l'objectif « Consciencieux » : prendre personnellement contact avec un indic dans chacun des six quartiers de la ville. Six sous-objectifs. À la fin de l'aventure, elle en a rempli quatre, soit plus de la moitié : elle gagne une réalisation. Si elle n'en avait rempli que deux, elle n'aurait rien gagné, et aurait pu continuer ou changer d'objectif.
 
 Un objectif peut aussi porter une complication : un agent _Endetté_ doit rembourser une forte somme à un usurier avant une échéance ou régler le problème autrement, sous peine de représailles.
@@ -163,18 +163,18 @@ Trouver un indic dans un lieu nécessite un **[[02-risques|risque]] d'Influence*
 >[!note]
 >Exploiter la faille d'un indic permet de le recruter de manière contrainte.
 
->[!Example]
+>[!Example] Exemple
 Mentaliste cherche à recruter une serveuse pour surveiller le bâtiment face à son café, le QG d'un agence ennemie. Elle n'a aucun levier, la serveuse est méfiante : c'est un échec cuisant, et elle connaît désormais son visage.
 ### Conséquences
 
 - **Réussite** : l'indic est recruté et inscrit dans la catégorie de la fiche d'antenne qui correspond à son rôle. Cela [[02-antenne#Développer l'antenne|développe l'antenne]].
 - **Échec** : l'indic refuse. L'agent ne peut retenter qu'en changeant de type de recrutement ou après une journée. 
 
->[!Example]
+>[!Example] Exemple
 Red Velvet convainc un médecin en exploitant sa tentation : un poste à l'étranger dans un mois. Aucun risque d'Influence, mais il réclame son billet d'avion et sa lettre d'embauche d'ici trois jours. Le docteur est recruté : il est ajouté à la catégorie Soins, +1 confiance. Si Red Velvet manque à sa parole, il s'arrête de les soigner, est supprimé de la catégorie et le jeton est retiré.
 # Silhouette
 
 Une silhouette a pour principale caractéristique de ne pas avoir de fiche de personnage. Mais il arrive que les agents s'attachent à l'un de ces figurants : le Narrateur peut alors le **promouvoir** en indic en lui inventant à la volée une profession, un rôle et un levier.
 
->[!example]
+>[!example] Exemple
 Mentaliste demande à la concierge de son immeuble de glisser une enveloppe jaune dans sa boîte aux lettres si quelqu'un entre chez elle, contre 10 $. Jusque-là simple silhouette, la concierge est promue en indic (profession : concierge, spécialité : informateur). Le Narrateur lui trouve un levier, au cas où l'équipe voudrait la recruter plus tard.

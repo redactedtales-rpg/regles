@@ -19,19 +19,27 @@ La Violence sert à agir sur le monde de manière forte. Elle est associée au m
 
 >[!note]
 >Note : la Violence sert également à déterminer l'initiative en [[04-combat|combat]].
+
+Les jetons de Violence sont rouge comme le sang.
 # Influence 
 
 L'Influence permet d'agir sur le monde de manière douce. Associée aux faveurs, à l'argent et aux négociations, à la persuasion, au chantage, à la recherche d'information, à la connaissance.
 
 **Risques associés** : interrogation, séduction, persuasion, recherche de contacts, convaincre, perception, fouille...
+
+Les jetons d'Influence sont blanc comme la connaissance.
 # Secret
 
 Le Secret détermine ce que le monde connaît de vous. Associé à la discrétion, à la couverture, à la protection de l'identité, au mensonge, au sang-froid.
 
 **Risques associés** : filature, surveillance, infiltration, bluff, dissimulation...
+
+Les jetons de Secret sont noir comme la nuit.
 # Confiance
 
 Il existe une quatrième vertu, la *Confiance*. La Confiance permet à une équipe de fonctionner efficacement, c'est le ciment entre ses différents membres ainsi qu'entre l'équipe son Agence. Contrairement aux autres types, il s'agit d'une vertu et de jetons collectifs. Les PNJ n'ont pas de score de Confiance. 
+
+Les jetons de Confiance sont vert comme l'équilibre.
 
 Un jeton de Confiance permet : 
 - d'être utilisé en lieu et place d'un jeton de n'importe quel autre type. Il est systématiquement consommé après utilisation. 

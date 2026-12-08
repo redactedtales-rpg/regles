@@ -10,7 +10,7 @@ Le matériel peut entrer en compte de deux manières différentes lors des [[02-
 - **Matériel nécessaire** : matériel nécessaire pour entreprendre un risque. L’agent doit posséder une arme pour tirer, un appareil photo pour prendre une photo, etc. **Le matériel nécessaire n'apporte pas d'avantage lors des risques.**
 - **Matériel de soutien** : matériel permettant d'effectuer plus efficacement une action. Par exemple, tabasser quelqu'un est plus facile avec un tonfa, ou de défoncer une porte avec un bélier. **Le matériel de soutien donne un avantage lors des risques associés.**
 
->[!example]
+>[!example] Exemple
 >La Flèche tire sur un espion ennemi avec son Walter PPK. Il s'agit d'un matériel nécessaire, qui ne donne pas d'avantage.
 >
 >Red Velvet se bat au corps à corps avec un garde. Elle pourrait le faire à mains nues, mais dispose d'un couteau, un matériel de soutien qui lui donne un avantage.
@@ -21,10 +21,10 @@ La qualité du matériel peut elle aussi impacter un risque, que le matériel so
 - Matériel *de qualité* : 1 avantage
 - *Camelote* : 1 désavantage
 
->[!example]
+>[!example] Exemple
 >La Flèche tire sur un espion ennemi avec son Walter PPK *de qualité*. Il obtient un avantage.
 >
->Red Velvet se bat au corps à corps avec un garde. Elle trouve un couteau, mais il s'agit de *camelote*, l'utilise ne donnera aucun avantage.
+>Red Velvet se bat au corps à corps avec un garde. Elle trouve un couteau à beurre, il s'agit de *camelote*, l'utiliser ne donnera aucun avantage.
 
 ## Matériel sophistiqué
 
@@ -33,7 +33,7 @@ Certains matériels sont *sophistiqués* et nécessitent un entrainement particu
 >[!note]
 Du matériel peut être *sophistiqué* et *de qualité*, ou *sophistiqué* et *camelote*.
 
->[!example]
+>[!example] Exemple
 Exemple de matériel sophistiqué : hélicoptère, lance-flammes, ordinateur (suivant la période), micros dissimulés... 
 # Caisse de matériel
 

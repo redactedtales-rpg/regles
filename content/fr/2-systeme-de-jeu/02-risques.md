@@ -7,9 +7,9 @@ Le *risque* est le deuxième pilier des règles de ~~Redacted Tales~~. Il s'agit
 - à l'issue incertaine 
 - qui peut avoir un impact significatif sur la partie
 
->[!example]
+>[!example] Exemple
 >**Pas un risque** : 
->- *issue ni incertaine, pas d'impact significatif* : acheter un ticket de bus, entrer dans un lieu public. 
+>- *issue certaine, pas d'impact significatif* : acheter un ticket de bus, entrer dans un lieu public. 
 >- *issue incertaine, pas d'impact significatif* : fouiller un endroit qui n'a rien à voir avec l'intrigue, jouer aux fléchettes seul dans sa chambre.
 >- *issue certaine, impact significatif* : action impossible (force surhumaine, négociation irréaliste), ou au contraire évidente (un Service payé au prix)
 >
@@ -75,7 +75,7 @@ Idem dans le sens inverse :
 - [[08-etats|Etats]] négatifs
 - Matériel de mauvaise qualité ([[04-materiel#Camelote|Camelote]])
 
->[!example]
+>[!example] Exemple
 > Velvet Reverb (Ingénieur, traits positifs : Compétent, Technicien, Progressiste, traits négatifs Franc, Crédule, Chétif) cherche à ouvrir la porte d'un bureau.
 > 
 > Il peut parier un jeton de Violence et tenter de forcer la porte.  
@@ -104,7 +104,7 @@ Le jeton parié n'est pas compté dans le score de VIS de l'agent.
 
 Les autres avantages de l'antagoniste, comme le matériel, sont décomptés comme des désavantages pour l'agent et vice-versa.
 
->[!example]
+>[!example] Exemple
 >Black Eye (Agent de terrain, traits positifs Bagarreur, Athlétique, Précis) neutralise en silence un garde ennemi (silhouette 2/1/1). Elle a 4 jetons de Violence, en parie 1 et en garde 3. Le jeton parié n’est pas compté dans le VIS.
 >- Violence : 3 (Black Eye) contre 2 (garde). La différence est de +1, donc 1 avantage pour l’agent.
 >- Trait : Bagarreur (corps à corps) : +1.
@@ -124,7 +124,7 @@ Les risque antagonistes d'influences peuvent être soumis à des modificateurs s
 
 Il s'agit d'un risque, le plus souvent antagoniste, imposé par le Narrateur à l'agent. **Un agent n'a pas à parier de jeton** pour entrer dans un risque réactionnel. Il ne peut donc pas en perdre, sauf un jeton de confiance en cas d'échec critique.
 
->[!example]
+>[!example] Exemple
 >**Violence** : Red Velvet se fait tirer dessus par un espion ennemi. Elle plonge à couvert et fait un risque réactionnel de Violence.
 >**Influence** : Quelqu'un prend en La Flèche en filature. Ce dernier fait un risque réactionnel d'Influence pour déterminer s'il s'en rend compte ou non.
 >**Secret** : Spectre entre dans un entrepôt de nuit. Le lieu lui paraissait désert, mais il un garde est surgit à un détour. Il doit faire un risque réactionnel de Secret pour rester dissimulé.
